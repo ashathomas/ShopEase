@@ -1,0 +1,7 @@
+:root { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #202124; background: #f7f8fa; }
+body { margin: 0; background: #f7f8fa; min-height: 100vh; }
+.hero { background: linear-gradient(115deg, #212529, #626b75); }
+.product-image { height: 220px; object-fit: cover; background: #eef0f2; }
+.product-card { transition: transform .18s ease, box-shadow .18s ease; }
+.product-card:hover { transform: translateY(-3px); }
+.card { border: 0; }
